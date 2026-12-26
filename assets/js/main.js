@@ -1,6 +1,6 @@
 /* ==========================================================================
    Nate Burger — Main JavaScript
-   Mobile nav, scroll animations, back-to-top, header state
+   Mobile nav, scroll animations, back-to-top
    ========================================================================== */
 
 (function () {
@@ -112,25 +112,4 @@
     );
   }
 
-  // ---------- Header State: dark on hero, light after ----------
-  var header = document.querySelector('.site-header');
-  var hero = document.querySelector('.hero');
-
-  if (header && hero) {
-    // Start dark (over hero)
-    header.classList.add('header-dark');
-
-    window.addEventListener(
-      'scroll',
-      function () {
-        var heroBottom = hero.offsetTop + hero.offsetHeight - 80;
-        if (window.scrollY > heroBottom) {
-          header.classList.remove('header-dark');
-        } else {
-          header.classList.add('header-dark');
-        }
-      },
-      { passive: true }
-    );
-  }
 })();
