@@ -216,7 +216,7 @@ Every page **must** include:
 
 ### Planned
 
-- [ ] Favicon
+- [x] Favicon
 - [ ] Professional headshot (replace placeholder)
 - [ ] Real project screenshots for AI showcase cards
 - [ ] Resume PDF download (replace placeholder link)
@@ -265,3 +265,10 @@ Every page **must** include:
 - **Resume** — Replaced placeholder with real experience/education from Nate's resume PDF. Phone and email intentionally not published.
 - **Headshot** — Added `assets/images/nate-burger-headshot.jpg` to hero.
 - **Blog** — Replaced the three AI-written posts with posts grounded only in resume facts: `build-vs-buy-ai-product-decisions`, `wms-product-management-prioritization`, `agile-teams-organized-by-product`. Specific claims come from the resume; advice sections are general guidance and need Nate's review. Posts have no publish dates yet.
+
+### 2026-12-26 — Session 4 (New logo)
+
+- **Logo files** — Added Nate's final logo set in `assets/images/logo/`. Use the files as they are (no recoloring or retyping): green initials on cream (header), cream initials on dark green (footer), favicon file for the browser tab.
+- **Header** — Always cream now; removed the dark-over-hero state from CSS and JS so the green logo stays legible.
+- **Icons** — Added favicon and `apple-touch-icon.png` (180px, resized from the profile picture) to every page and the template.
+- **Not applied yet:** the rest of Nate's style guide (Gloock / Instrument Sans fonts, sentence-case headings, updated colors and buttons).
